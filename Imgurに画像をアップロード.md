@@ -1,6 +1,6 @@
 # imgur に複数画像をアップロードするショートカット 
 
-ショートカット Upload multi-images (Geschar 25, レス 255)
+ショートカット Upload multi-images (Geschar 25, レス 255) より
 > https://www.icloud.com/shortcuts/340e7d072d97462a8c55220a0ef891cd
 
 ## 注意
