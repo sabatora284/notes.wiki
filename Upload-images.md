@@ -16,7 +16,7 @@ Upload multi-images
 3) WEBブラウザから個人利用アプリとしてアクセス
 4) URLにアクセストークンが記述されている
 
-## [手順]
+### [手順]
 1) imgurにユーザーアカウントを登録
 2) https://api.imgur.com/oauth2/addclient にアクセス
 
