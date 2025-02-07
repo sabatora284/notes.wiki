@@ -1,25 +1,26 @@
-画像を選択してアップロードするショートカット
+# 画像を選択してアップロードするショートカット
+ショートカット単体では動作しない。
 
-  Upload multi-images (API)
-  [URL](https://www.icloud.com/shortcuts/340e7d072d97462a8c55220a0ef891cd)
+Upload multi-images (API)
+https://www.icloud.com/shortcuts/340e7d072d97462a8c55220a0ef891cd
 
-[注意]
+## [注意]
   Geschar の 設定> 書き込みの設定 で書き込み画面で画像を選択する を オンにして使用する
   個人のギャラリーにアップロードするためにアクセストークンが必要
   PCでWEBブラウザとメモ帳を並べての作業をおすすめ
 
-アクセストークンの取得方法
-[要約]
+# アクセストークンの取得方法
+## [要約]
 1) imgurにユーザーカウントを登録
 2) WEBブラウザから個人利用のimgurアプリ申請
 3) WEBブラウザから個人利用アプリとしてアクセス
 4) URLにアクセストークンが記述されている
 
-[手順]
+## [手順]
 1) imgurにユーザーアカウントを登録
 2) https://api.imgur.com/oauth2/addclient にアクセス
    Application name  → 適当になにか入力
-   Authorization type → Oauth 2 authorization without a callback URL
+   Authorization type → Oauth 2 authorization **without ** a callback URL
    Email: → 自分のメールアドレス
    
    [submit] すると ClientID と Client secret が得られるのでメモ帳にコピペする
