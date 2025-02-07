@@ -22,7 +22,7 @@ Geschar 25, レス 255 より
 2) https://api.imgur.com/oauth2/addclient にアクセス
 
    * Application name  → 適当になにか入力
-   * Authorization type → Oauth 2 authorization **without ** a callback URL
+   * Authorization type → 上から2つ目の Oauth 2 authorization **without** a callback URL
    * Email: → 自分のメールアドレス
    
    [submit] すると ClientID と Client secret が得られるのでメモ帳にコピペする
