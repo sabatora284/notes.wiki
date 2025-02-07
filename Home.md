@@ -1,1 +1,1 @@
-Welcome to the GescharTips wiki!
+掲示板ブラウザ Geschar を使うのに便利なあれこれ 
