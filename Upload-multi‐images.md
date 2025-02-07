@@ -1,7 +1,9 @@
 ## 画像を選択してアップロードするショートカット
 ショートカット単体では動作しない。
 
+ショートカット名
 Upload multi-images (API)
+URL
 https://www.icloud.com/shortcuts/340e7d072d97462a8c55220a0ef891cd
 
 ### [注意]
