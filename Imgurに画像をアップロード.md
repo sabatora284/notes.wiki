@@ -31,8 +31,7 @@ Geschar 25, レス 255 より
    XXXXXXXX に 2) で取得した ClientID を入力する
    > https://api.imgur.com/oauth2/authorize?client_id=XXXXXXXX&response_type=token
    
-4) imgurのトップに画面遷移するが URL欄にアクセストークンが記述されている
-   メモ帳にコピペする
+4) imgurのトップに画面遷移するが URL欄にアクセストークンが記述されているのでメモ帳にコピペする
    > https://imgur.com/#access_token="アクセストークン"&expires_in～(以下略)
    
 5) ショートカット内の「自分のアクセストークンを入力する」の部分にアクセストークンをペーストする
