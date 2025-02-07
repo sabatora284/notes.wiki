@@ -1,4 +1,4 @@
-# iOS のショートカットアプリを利用して imgur に複数画像をアップロードする
+# iOS のショートカット機能を利用して imgur に複数画像をアップロードする
 
 ショートカット Upload multi-images (Geschar 25, レス 255)
 > https://www.icloud.com/shortcuts/340e7d072d97462a8c55220a0ef891cd
