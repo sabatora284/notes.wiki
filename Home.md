@@ -2,4 +2,4 @@
 
 アプリの開発者状況や作者からの公式のお知らせ
 
-**設定** > **開発状況・お知らせ** (https://geschar.app/recent)
+**設定 > 開発状況・お知らせ** (https://geschar.app/recent)
