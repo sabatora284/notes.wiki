@@ -32,7 +32,13 @@ Geschar 25, レス 255 より
    > https://api.imgur.com/oauth2/authorize?client_id=XXXXXXXX&response_type=token
    
 4) imgurのトップに画面遷移するが URL欄にアクセストークンが記述されているのでメモ帳にコピペする
-   > https://imgur.com/#access_token="アクセストークン"&expires_in～(以下略)
+   > `https://imgur.com/#access_token="アクセストークン"&expires_in～(以下略)`
+
+   > **[補足]** PhoneのSafariだけで完結させたいけど「4) imgurのトップに画面遷移する」のところでImgurアプリが起動してしまう場合
+
+   > Safariでimgurを検索して、検索結果からimgurサイトを開く
+   > 通常はリンクをタップするとImgurアプリが起動するが、リンクを長押しして「新規タブで開く」で開いた後はリンクをタップしてもImgurアプリが立ち上がらなくなる
+   > (Geschar 28 レス 358)
    
 5) ショートカット内の「自分のアクセストークンを入力する」の部分にアクセストークンをペーストする
 
