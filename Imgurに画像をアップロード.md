@@ -1,9 +1,22 @@
 **imgur に複数画像をアップロードするショートカット**
 
-Geschar 25, レス 255 より
+[アクセストークンが必要]
+Upload Images +Resize rev.3
+https://www.icloud.com/shortcuts/bf3cce0214944206aad212129df7c832
 
-ショートカット Upload multi-images (API)
-> https://www.icloud.com/shortcuts/340e7d072d97462a8c55220a0ef891cd
+アップロード済み画像を再投稿
+Repost Images
+https://www.icloud.com/shortcuts/c26bc12a95474c918441fb15999743bf
+
+画像を選択して削除
+Delete Images
+https://www.icloud.com/shortcuts/445ed38c63004b5b848c9be78edce85c
+
+[アクセストークン不要]
+Imgur 公式アクション版
+Upload Images (Action)
+https://www.icloud.com/shortcuts/56177d24ec344ced9c797e1957c8fad8
+
 
 **注意**
 *   Geschar の **設定 > 書き込みの設定** で **書き込み画面で画像を選択する** を オンにして使用する
