@@ -16,7 +16,7 @@ https://www.icloud.com/shortcuts/fa1af0f43c0d4d209833137ba9eb68f5
 Delete Images
 https://www.icloud.com/shortcuts/445ed38c63004b5b848c9be78edce85c
 
-[アクセストークン不要 (Imgur の都合で動作しない)]
+[アクセストークン不要 (Imgur の都合で動作したりしなかったり)]
 Imgur 公式アクション版
 Upload Images (Action)
 https://www.icloud.com/shortcuts/56177d24ec344ced9c797e1957c8fad8
