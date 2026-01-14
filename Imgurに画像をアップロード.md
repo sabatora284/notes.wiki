@@ -2,12 +2,15 @@
 
 [アクセストークンが必要]
 
-Upload Images +Resize rev.3
+Upload Images +Resize rev.3 (リサイズできる)
 https://www.icloud.com/shortcuts/bf3cce0214944206aad212129df7c832
 
+gif もアップロードしたい
+https://www.icloud.com/shortcuts/bd0875009c874c7eb244786b4dd323ba
+
 アップロード済み画像を再投稿
-Repost Images
-https://www.icloud.com/shortcuts/c26bc12a95474c918441fb15999743bf
+画像を再投稿したい
+https://www.icloud.com/shortcuts/fa1af0f43c0d4d209833137ba9eb68f5
 
 画像を選択して削除
 Delete Images
